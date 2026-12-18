@@ -209,14 +209,13 @@ tela('s08b-kit.html', '''
       <p class="anima d2">Testeira expansiva, régua, wobbler, stopper e precificadores numa gôndola de aço comum, sem produto, para ver cada peça.</p>
     </div>
     <div class="dn-comp lv">''' + cel('testeira.webp', 'Abre e fecha', 'Testeira expansiva', '59 cm fechada, 113 cm aberta: as lâminas correm por trás', 1, ' style="grid-column:span 2"', 'testeira.webp', True)
-     + cel('kit.webp', 'Kit completo', 'Gôndola de 2 m', 'dois vãos de 1 m, todas as peças', 2)
-     + cel('regua.webp', 'Régua', 'Régua de gôndola', '95,6 × 12,8 cm, no trilho de preço', 3)
-     + cel('wobbler.webp', 'Wobbler', 'Wobbler recortado', 'Ø 14,7 cm, braço em PETG cristal', 4)
-     + cel('stopper.webp', 'Stopper', 'Stopper', '12,3 × 21,7 cm, lado reto preso na gôndola', 5)
-     + cel('precificador.webp', 'Precificador', 'Precificadores', 'versões 15g e 25g, aba no trilho de preço', 6)
-     + REGRA % ('', 'Regra', 'Aplica na gôndola que a loja já tem.', 'Encaixe no trilho de preço e no topo do painel, sem furar nem colar.') + '''
+     + cel('regua.webp', 'Régua', 'Réguas de gôndola', '26,8 × 3,6 cm, na canaleta de preço: três por vão, em todas as prateleiras', 2, ' style="grid-column:span 2"')
+     + cel('wobbler.webp', 'Wobbler', 'Wobbler', 'Ø 14,7 cm, preso por clipe em arco de PET cristal', 3)
+     + cel('stopper.webp', 'Stopper', 'Stopper', '12,3 × 21,7 cm, lado reto preso na gôndola', 4)
+     + cel('precificador.webp', 'Precificador', 'Precificadores', '15g e 25g: janela vazada sobre a etiqueta, peso dobrado a 90°', 5)
+     + REGRA % ('', 'Regra', 'Aplica na gôndola que a loja já tem.', 'Encaixe na canaleta de preço e no topo do painel, sem furar nem colar.') + '''
     </div>
-    <aside class="roteiro" hidden>Além do display, o kit de gôndola leva YoPRO para a gôndola que a loja já tem. A testeira expansiva abre de 59 para 113 centímetros e se ajusta ao vão. A régua vai no trilho de preço, o wobbler e o stopper chamam a atenção no corredor, e os precificadores destacam a proteína. Tudo encaixa, sem furar nem colar.</aside>
+    <aside class="roteiro" hidden>Além do display, o kit de gôndola leva YoPRO para a gôndola que a loja já tem. A testeira expansiva abre de 59 para 113 centímetros e se ajusta ao vão. As réguas entram na canaleta de preço, o wobbler e o stopper chamam a atenção no corredor, e os precificadores emolduram a etiqueta e dobram o peso para o corredor. Tudo encaixa, sem furar nem colar.</aside>
   </section>
 ''')
 
@@ -279,40 +278,7 @@ tela('s10-tecnologia.html', '''
   </section>
 ''')
 
-# 11 · fim
-tela('s11-fim.html', '''
-  <!-- 11 · próximos passos e cartela institucional da 75 LAB -->
-  <section class="tela escuro fm" data-titulo="Próximos passos" data-capitulo="Fim">
-    __MARCAS__
-    <div class="fm-esq">
-      <span class="eyebrow anima">Próximos passos</span>
-      <h2 class="anima d1">Do 3D aprovado <em>à loja pronta.</em></h2>
-      <ol class="fm-passos anima d2">
-        <li><b>01</b><span><strong>Aprovação do display modular</strong>configurações e lateral cambiável</span></li>
-        <li><b>02</b><span><strong>Enxoval de apoio</strong>régua, stopper, testeira, wobbler e porta-preço</span></li>
-        <li><b>03</b><span><strong>Projeto executivo e orçamento</strong>medidas, materiais e lote por cluster</span></li>
-        <li><b>04</b><span><strong>Piloto</strong>lojas por cluster, com auditoria no app de campo</span></li>
-      </ol>
-      <div class="fm-acoes anima d3">
-        <a class="botao ouro" href="mailto:contato@75lab.com.br?subject=Danone%20PDV%202027%20%C2%B7%20YoPRO">Fale com a 75 LAB</a>
-        <a class="botao fm-tel" href="tel:+551150267313">(11) 5026-7313</a>
-      </div>
-    </div>
-    <div class="fm-cartela anima d3">
-      <img class="fm-lab" src="assets/logos/logo-branco.svg" alt="75 LAB">
-      <p class="fm-rs">75 LAB Estratégia, Design e Produção Ltda.</p>
-      <dl>
-        <dt>CNPJ</dt><dd>55.470.982/0001-77</dd>
-        <dt>Inscrições</dt><dd>Municipal 351218 · Estadual 799.908.799.119</dd>
-        <dt>São Paulo</dt><dd>Av. das Nações Unidas, 12.901, 12º andar<br>São Paulo · SP · <span class="nw">CEP 04578&#8209;910</span></dd>
-        <dt>São Bernardo</dt><dd>Rua Jurubatuba, 1.350, cj. 911<br>São Bernardo do Campo · SP · <span class="nw">CEP 09725&#8209;630</span></dd>
-        <dt>Contato</dt><dd>(11) 5026-7313 · contato@75lab.com.br · 75lab.com.br</dd>
-        <dt>Redes</dt><dd>@setecincolab · linkedin.com/company/75lab</dd>
-      </dl>
-    </div>
-    <aside class="roteiro" hidden>Os próximos passos: aprovar o display modular e as configurações; desdobrar o enxoval de apoio; fazer o projeto executivo com o orçamento por cluster; e rodar um piloto com auditoria pelo app de campo. Estamos à disposição pelo contato@75lab.com.br e pelo telefone (11) 5026-7313.</aside>
-  </section>
-''')
+# 11 a 20 · telas da agência (Por que a 75 LAB): geradas por fonte/agencia.py
 
 # 02 · quem é a 75 LAB: fica pronta em src/s02-75lab.html (texto institucional da 75 LAB, editado à mão)
 print('telas geradas')

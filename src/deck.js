@@ -26,7 +26,7 @@
 
   /* números que contam */
   function contar(el){
-    const alvo=parseFloat(el.dataset.conta),casas=+el.dataset.casas||0,fmt=v=>v.toFixed(casas).replace('.',',');
+    const alvo=parseFloat(el.dataset.conta),casas=+el.dataset.casas||0,nf=new Intl.NumberFormat('pt-BR',{minimumFractionDigits:casas,maximumFractionDigits:casas}),fmt=v=>nf.format(v);
     if(modoPdf||html.classList.contains('cel')){el.textContent=fmt(alvo);return;}
     const t0=performance.now();(function p(t){const f=Math.min(1,(t-t0)/1200);el.textContent=fmt(alvo*(1-Math.pow(1-f,3)));if(f<1)requestAnimationFrame(p);})(t0);
   }
